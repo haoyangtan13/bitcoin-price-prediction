@@ -1,5 +1,10 @@
 # Bitcoin Price Prediction
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/haoyangtan13/bitcoin-price-prediction/blob/master/notebooks/bitcoin_price_prediction.ipynb)
+
 Machine learning project predicting Bitcoin prices from historical market indicators, built for the WIA1007 (Data Science) course at Universiti Malaya.
 
 ## Overview
@@ -53,4 +58,4 @@ Data cleaning steps included handling missing values and outliers (via IQR), fix
 
 ## Author
 
-Tan Hao Yang ([@hytan19](https://github.com/hytan19))
+**Tan Hao Yang** — [@haoyangtan13](https://github.com/haoyangtan13)
